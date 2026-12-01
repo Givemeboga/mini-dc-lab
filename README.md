@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/logo/ram-plus-logo-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/logo/ram-plus-logo-light.png">
+  <img src="docs/logo/ram-plus-logo-light.png" alt="RAM+ Data Center" width="460">
+</picture>
 
 # RAM+ Data Center — Containerlab Lab
 
